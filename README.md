@@ -5,6 +5,10 @@ Deterministic detectors find a breached standard, a model picks which specialist
 result is a `QualityCase` that a person approves and code re-checks. It is a prototype for a
 controlled demonstration, not a production system.
 
+> **Version note.** The business case cites prototype commit `a97d2f8` from the development
+> history. This public repository holds the same code, published as a fresh history with the
+> confidential case dataset removed; see [dataset/README.md](dataset/README.md) to add it.
+
 ## What EQT does and how it is built
 
 It follows marketplace quality problems from detection to independent verification: which
