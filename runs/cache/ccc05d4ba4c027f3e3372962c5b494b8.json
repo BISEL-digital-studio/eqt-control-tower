@@ -1,0 +1,14 @@
+{
+ "agent": "merchant_comms",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "subject": "Update policy for 8 misconfigured deals",
+  "body": "We noticed 8 misconfigured deals affecting 96 orders that were mistakenly set to Final Sale, resulting in 72 contacts and 1498.20 dollars in refunds. Please update the policy for these deals to refundable immediately.",
+  "tone": "firm",
+  "asks": [
+   "Update the policy for the 8 misconfigured deals from Final Sale to refundable"
+  ]
+ }
+}

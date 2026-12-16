@@ -1,0 +1,12 @@
+{
+ "agent": "root_cause",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "owner": "Merchant Ops",
+  "fix": "Implement validation rules to prevent Final Sale misconfigurations during deal setup.",
+  "case_summary": "A critical platform policy misconfiguration affecting 3045 out of 3816 Final Sale deals caused 453 escalations and 30502 affected orders. Top contact reasons include undisclosed restrictions and expired deals, driving up contact costs and support volume.",
+  "success_metric": "Reduction in misconfigured final sale deals"
+ }
+}

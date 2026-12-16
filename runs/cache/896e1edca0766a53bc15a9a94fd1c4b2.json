@@ -1,0 +1,15 @@
+{
+ "agent": "merchant_comms",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "subject": "Action required regarding your active deals on the marketplace",
+  "body": "Hello Merchant_0893, we are reviewing your account status after 60 months on the platform. With 13 active deals, your current average rating of 2.8 and refund rate of 0.2414 require immediate attention to improve customer satisfaction. Please respond to customer inquiries within our standard timeframe instead of the current 12.7 days average, and address the quality trajectory issues for your 8 live deals immediately.",
+  "tone": "firm",
+  "asks": [
+   "Improve customer response times from 12.7 days to meet platform standards",
+   "Address quality issues for the 8 live deals"
+  ]
+ }
+}

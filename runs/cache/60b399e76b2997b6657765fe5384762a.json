@@ -1,0 +1,24 @@
+{
+ "agent": "reply_reader",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "intent": "confirms_partial",
+  "confirmed_deal_ids": [
+   "D-06CD6682",
+   "D-12666A7D",
+   "D-6A62D8B4",
+   "D-761C3062",
+   "D-7F9CFFF9"
+  ],
+  "declined_deal_ids": [
+   "D-807D37BA",
+   "D-98DB8DA2",
+   "D-FA100F23"
+  ],
+  "declined_reason": "Those services are booked against specific staff hours, and our finance lead wants to look at what a refundable policy would cost us before we agree.",
+  "commitment_summary": "The merchant switched five deals to refundable and paused the remaining three pending financial review.",
+  "tone_note": "Provide helpful context and financial data when writing to this merchant to address their concerns."
+ }
+}

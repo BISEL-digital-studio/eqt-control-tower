@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalog X-ray · EQT Control Tower</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="view.css">
+<aside>
+<div class="brand"><b>EQT</b><strong>Control Tower<small>Quality management</small></strong></div>
+<nav><a id="back" href="/#overview" hidden>←　 Overview</a><a href="#overview" aria-current="true">▦　 Catalog X-ray</a><a href="#distribution">▥　 Distribution</a><a href="#explorer">☷　 Deal explorer</a><a href="#evidence">◎　 Standard &amp; evidence</a></nav>
+<footer><strong>Synthetic data</strong><br>Read-only source snapshot</footer>
+</aside>
+<main id="overview">
+<header>Quality Control Tower <span>Read-only</span></header>
+<h1>Catalog X-ray</h1>
+<p id="intro" role="status">Reading Final Sale deals…</p>
+<div id="view" hidden>
+<section id="summary"></section>
+<p id="caveat"><strong>Historical exposure and open-order exposure overlap and must not be added together.</strong> These are exposure estimates, not proven savings.</p>
+<section id="distribution"></section>
+<form id="filters">
+<label>Deal<input id="deal" type="search" placeholder="Title or ID"></label>
+<label>Merchant<input id="merchant" type="search" placeholder="Name or ID"></label>
+<label>Category<select id="category"><option value="">All categories</option></select></label>
+<label>Configuration<select id="status"><option value="bad">Misconfigured</option><option value="good">Correct</option><option value="all">All Final Sale</option></select></label>
+<button type="reset">Reset</button>
+</form>
+<article id="explorer">
+<header><h2>Deal explorer</h2><p id="count" aria-live="polite"></p>
+<select aria-label="Rows per page" id="size"><option>10</option><option>25</option><option>50</option></select></header>
+<div class="scroll"><table><thead></thead><tbody></tbody></table></div>
+<p id="empty" hidden>No matching deals. Try a shorter search or reset the filters.</p>
+<header id="pages"></header>
+</article>
+<details id="evidence"><summary>STD-CATALOG-01　·　Evidence, method and comparison</summary><div></div><article id="compare"></article></details>
+</div>
+</main>
+<dialog aria-labelledby="title"><form method="dialog"><button>Close ×</button></form><div></div></dialog>
+<script type="module" src="view.js"></script>
+</html>

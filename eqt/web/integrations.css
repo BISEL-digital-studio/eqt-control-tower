@@ -1,0 +1,26 @@
+.int-head .sub { margin-top: var(--s2); }
+.flow { list-style: none; margin: var(--s4) 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s2); counter-reset: flow; }
+.flow li { counter-increment: flow; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-in); padding: var(--s3); min-width: 0; }
+.flow b { display: block; font: 700 14px/1.4 var(--display); color: var(--forest); }
+.flow b::before { content: counter(flow) ". "; color: var(--brand-ink); }
+.flow span { font-size: 12.5px; color: var(--ink-3); }
+.connection .head, .helpdesk .head { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; justify-content: space-between; }
+.connection .marks { margin: 0; }
+.connection .actions { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s4); }
+.connection [role="status"], .connection [role="alert"] { margin-top: var(--s3); }
+p.error[role="alert"] { background: #fdecdf; color: #94400e; border-radius: var(--r-in); padding: var(--s3) var(--s4); }
+.int-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); }
+.setup, .plain-list { padding-left: 20px; margin: var(--s3) 0; }
+.setup li, .plain-list li { margin-bottom: var(--s2); }
+.tickets, .deal-tickets { list-style: none; margin: var(--s3) 0; padding: 0; display: grid; gap: var(--s2); }
+.tickets li { border: 1px solid var(--line); border-radius: var(--r-in); padding: var(--s3); min-width: 0; overflow-wrap: anywhere; }
+.t-head { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; }
+.t-head a { font-weight: 700; color: var(--brand-ink); }
+.tickets .tag { margin-right: var(--s2); }
+.deal-tickets li { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); align-items: center; border: 1px solid var(--line); border-left: 4px solid var(--sage); border-radius: var(--r-in); padding: var(--s2) var(--s3); }
+.deal-tickets li.held { border-left-color: #c8641e; }
+.helpdesk .note, .helpdesk details { margin-top: var(--s3); }
+@media (max-width: 900px) {
+  .flow { grid-template-columns: minmax(0, 1fr); }
+  .int-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

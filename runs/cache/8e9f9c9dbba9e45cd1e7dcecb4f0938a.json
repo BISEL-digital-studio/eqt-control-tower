@@ -1,0 +1,15 @@
+{
+ "agent": "merchant_comms",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "subject": "Action required regarding your active deals",
+  "body": "Hello Merchant_1388, thank you for your 17 months with us in Food & Drink. We noticed your 14 active deals currently have a 4.1 rating and a 28.99 percent refund rate across 69 orders. Please improve your quality trajectory and address customer escalations promptly.",
+  "tone": "firm",
+  "asks": [
+   "Improve quality trajectory",
+   "Address customer escalations"
+  ]
+ }
+}

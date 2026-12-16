@@ -1,0 +1,19 @@
+{
+ "agent": "orchestrator",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "served_model": "gemini-3.8-flash",
+ "output": {
+  "calls": [
+   {
+    "specialist": "blast_radius",
+    "reason": "Quantifies still-open platform orders and active dollar exposure from the misconfigured Final Sale deals."
+   },
+   {
+    "specialist": "root_cause",
+    "reason": "Identifies the upstream bug and builds an escalation case with an action plan for the owning team to prevent further catalog misconfigurations."
+   }
+  ],
+  "rationale": "Only blast_radius and root_cause operate at platform scope across multiple merchants. Sizing current open exposure first gives root_cause the full operational context to drive the upstream systemic fix."
+ }
+}

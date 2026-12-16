@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.DS_Store
+# The LLM cache that powers --replay lives in runs/ (committed), never here.
+
+# Interview brief: kept local, not published with the repo.
+ASSIGNMENT.pdf
+
+# Dry runs and fixture runs are scratch; only live and replay runs are demo artifacts.
+runs/*-dry-run*/
+runs/*-fixtures/
+
+# Replays repeat a live run; keep them out of git
+runs/*-replay*/
+
+# Demo working state, rebuilt by `python -m eqt.demo`
+/data/
+
+# The case dataset is confidential: keep the CSVs local (see dataset/README.md).
+dataset/*.csv
+tests/fixtures/*.csv

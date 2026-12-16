@@ -1,0 +1,23 @@
+{
+ "agent": "orchestrator",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "served_model": "gemini-3.8-flash",
+ "output": {
+  "calls": [
+   {
+    "specialist": "deal_auditor",
+    "reason": "Audits the 8 misconfigured Final Sale deals in the merchant's catalog and proposes the corrected policy terms."
+   },
+   {
+    "specialist": "root_cause",
+    "reason": "Identifies the upstream cause of the Final Sale misconfiguration and assigns the owning team to prevent recurrence."
+   },
+   {
+    "specialist": "merchant_comms",
+    "reason": "Drafts an explanatory update to the merchant incorporating the audit findings and policy corrections."
+   }
+  ],
+  "rationale": "Deal auditor and root cause address catalog corrections and upstream prevention without wasting cycles on compensation sizing. Merchant comms runs last to incorporate the findings into the merchant notification."
+ }
+}

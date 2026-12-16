@@ -1,0 +1,12 @@
+{
+ "agent": "root_cause",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "owner": "Merchant Ops",
+  "fix": "Implement validation checks during deal creation to prevent Final Sale misconfigurations and ensure all restrictions are correctly set.",
+  "case_summary": "A recurring escalation driver involves Final Sale misconfigurations, leading to 453 escalations with a root cause tied to policy misconfig affecting 8 deals and 96 orders. Customers frequently contacted support regarding undisclosed restrictions and expired deals. The upstream fix targets merchant deal setup validation to stop these misconfigurations before publishing.",
+  "success_metric": "Reduction in misconfigured_orders count"
+ }
+}

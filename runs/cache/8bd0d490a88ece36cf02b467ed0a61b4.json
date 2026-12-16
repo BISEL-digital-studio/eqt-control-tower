@@ -1,0 +1,15 @@
+{
+ "agent": "orchestrator",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "served_model": "gemini-3.8-flash",
+ "output": {
+  "calls": [
+   {
+    "specialist": "merchant_comms",
+    "reason": "Drafts a performance outreach email to the merchant regarding unacceptable response times and elevated refund rates across active deals."
+   }
+  ],
+  "rationale": "The merchant drift signal reflects operational underperformance rather than a deal misconfiguration, making merchant comms the only relevant specialist for this merchant-level scope. Engaging the merchant directly targets root-cause resolution without superfluous misconfiguration tooling."
+ }
+}

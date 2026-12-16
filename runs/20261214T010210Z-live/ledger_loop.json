@@ -1,0 +1,92 @@
+{
+ "entries": [
+  {
+   "agent": "reply_reader",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "served_model": "gemini-3.5-flash-lite",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_read_tokens": 0,
+   "attempts": 0,
+   "list_usd": 0.0,
+   "usd": 0.0,
+   "price_known": true,
+   "source": "disk_cache",
+   "signal": "M-928E726A"
+  },
+  {
+   "agent": "deal_auditor",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "served_model": "gemini-3.5-flash-lite",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_read_tokens": 0,
+   "attempts": 0,
+   "list_usd": 0.0,
+   "usd": 0.0,
+   "price_known": true,
+   "source": "disk_cache",
+   "signal": "M-928E726A"
+  },
+  {
+   "agent": "merchant_comms",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "served_model": "gemini-3.5-flash-lite",
+   "input_tokens": 756,
+   "output_tokens": 161,
+   "cache_read_tokens": 0,
+   "attempts": 1,
+   "list_usd": 0.000629,
+   "usd": 0.000629,
+   "price_known": true,
+   "source": "api",
+   "signal": "M-928E726A"
+  }
+ ],
+ "totals": {
+  "usd": 0.000629,
+  "list_usd": 0.000629,
+  "input_tokens": 756,
+  "output_tokens": 161,
+  "calls": 3,
+  "by_source": {
+   "disk_cache": 2,
+   "api": 1
+  },
+  "by_agent": {
+   "reply_reader": {
+    "calls": 1,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "usd": 0.0,
+    "list_usd": 0.0,
+    "models": [
+     "gemini/gemini-3.5-flash-lite"
+    ]
+   },
+   "deal_auditor": {
+    "calls": 1,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "usd": 0.0,
+    "list_usd": 0.0,
+    "models": [
+     "gemini/gemini-3.5-flash-lite"
+    ]
+   },
+   "merchant_comms": {
+    "calls": 1,
+    "input_tokens": 756,
+    "output_tokens": 161,
+    "usd": 0.000629,
+    "list_usd": 0.000629,
+    "models": [
+     "gemini/gemini-3.5-flash-lite"
+    ]
+   }
+  }
+ }
+}

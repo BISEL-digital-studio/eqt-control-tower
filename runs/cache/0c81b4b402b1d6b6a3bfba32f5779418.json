@@ -1,0 +1,12 @@
+{
+ "agent": "root_cause",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "owner": "Engineering",
+  "fix": "Rebuild and stabilize the booking system integration to prevent sync failures that cause expiration and term mismatches.",
+  "case_summary": "Booking system sync failures drove 468 escalations, representing 15.6 percent of escalations with a 100 percent repeat and preventable share. Top contact reasons include deals expiring before use and merchants changing terms. The issue spans categories like Travel, Education, and Retail, leading to high exposure and resolution times.",
+  "success_metric": "Reduction in booking sync error rates"
+ }
+}

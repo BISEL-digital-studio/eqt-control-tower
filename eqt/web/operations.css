@@ -1,0 +1,16 @@
+.ops { overflow-wrap: anywhere; min-width: 0; }
+.ops .metrics, .ops .fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(150px,100%),1fr)); gap: var(--s3); }
+.ops .metric { text-align: left; border: 1px solid var(--line); border-radius: var(--r-in); background: var(--surface); padding: var(--s4); font: inherit; color: var(--ink-2); cursor: pointer; }
+.ops .metric:hover, .ops .metric[aria-pressed=true] { background: var(--mint); border-color: var(--brand-ink); }
+.ops .metric strong { display: block; font: 800 26px var(--display); color: var(--forest); }
+.ops .entry { padding: var(--s4) 0; border-top: 1px solid var(--line); }
+.ops .entry p { white-space: pre-wrap; margin-block: var(--s2); }
+.ops .entry .actions { margin-top: var(--s3); }
+.ops .entry h3 { margin-block: var(--s2); }
+.ops .entry blockquote { margin: var(--s3) 0; background: var(--soft); border-left: 3px solid var(--sage); padding: var(--s3); }
+.ops .column, .ops .entry, .ops .fields > * { min-width: 0; }
+.ops details { margin-top: var(--s3); }
+.ops .filters-bar { display: flex; gap: var(--s2); flex-wrap: wrap; }
+.ops .filters-bar > label { flex: 1 1 145px; }
+.ops .form-area { scroll-margin-top: 80px; }
+.ops a { font-weight: 600; }

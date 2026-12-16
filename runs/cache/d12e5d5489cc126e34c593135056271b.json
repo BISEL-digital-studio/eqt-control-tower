@@ -1,0 +1,15 @@
+{
+ "agent": "merchant_comms",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "subject": "Action required regarding your active deals",
+  "body": "Hello Merchant_1388 team. We noticed your quality status is critical with 14 active deals and a refund rate of 0.2899. Please pause 7 live deals and improve your average response time from 6.2 days immediately to protect your rating.",
+  "tone": "firm",
+  "asks": [
+   "Pause 7 live deals",
+   "Improve response time"
+  ]
+ }
+}

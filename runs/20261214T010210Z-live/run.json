@@ -1,0 +1,37 @@
+{
+ "run": "20261214T010210Z-live",
+ "mode": "live",
+ "routes": {
+  "orchestrator": {
+   "role": "orchestrator",
+   "provider": "gemini",
+   "model": "gemini-3.8-flash",
+   "effort": "medium"
+  },
+  "specialist": {
+   "role": "specialist",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "effort": "low"
+  }
+ },
+ "signals": 91,
+ "handled": 9,
+ "cases": 9,
+ "decided_by": {
+  "orchestrator": 9,
+  "dry_run_default": 0,
+  "fallback_default": 0
+ },
+ "specialist_calls": 14,
+ "calls_by_source": {
+  "disk_cache": 15,
+  "deterministic": 1,
+  "api": 5
+ },
+ "input_tokens": 8867,
+ "output_tokens": 601,
+ "usd": 0.004162,
+ "list_usd": 0.004162,
+ "errors": []
+}

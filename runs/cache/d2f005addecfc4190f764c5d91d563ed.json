@@ -1,0 +1,12 @@
+{
+ "agent": "root_cause",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "owner": "Merchant Ops",
+  "fix": "Log the source of the flag; how the flag gets set is not established.",
+  "case_summary": "We observed 453 escalations related to Final Sale misconfiguration, resulting in high contact and refund rates. How the flag gets set is not established. Merchant concentration, category concentration, and recent regression hypotheses are refuted, and the product default hypothesis remains inconclusive.",
+  "success_metric": "Volume of orders with logged flag provenance"
+ }
+}

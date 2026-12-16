@@ -1,0 +1,15 @@
+{
+ "agent": "merchant_comms",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "subject": "Action required: Health & Beauty live deals and customer metrics",
+  "body": "Hello Merchant_0893, we appreciate your 60 months on the platform. However, your current active deals count of 13 and critical quality trajectory require immediate attention. With an average rating of 2.8, 74 contacts, 6 escalations, and a refund rate of 0.2414 across 87 orders, we need you to reduce your active deals to 8 and improve your average response days from 12.7. Please update your inventory and response times today.",
+  "tone": "firm",
+  "asks": [
+   "Reduce active deals to 8",
+   "Improve response times"
+  ]
+ }
+}

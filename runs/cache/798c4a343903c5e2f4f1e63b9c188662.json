@@ -1,0 +1,19 @@
+{
+ "agent": "orchestrator",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "served_model": "gemini-3.8-flash",
+ "output": {
+  "calls": [
+   {
+    "specialist": "blast_radius",
+    "reason": "Quantifies still-open orders and exact financial exposure across misconfigured deals at platform scale."
+   },
+   {
+    "specialist": "root_cause",
+    "reason": "Identifies the owning team and designs the upstream policy fix to eliminate recurring value loss."
+   }
+  ],
+  "rationale": "Because the signal is platform-scoped, merchant-specific specialists cannot run. Blast radius establishes the precise platform exposure so root cause can package a complete escalation case and upstream fix."
+ }
+}

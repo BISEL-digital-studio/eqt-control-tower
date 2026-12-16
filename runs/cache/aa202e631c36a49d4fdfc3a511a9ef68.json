@@ -1,0 +1,12 @@
+{
+ "agent": "root_cause",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "owner": "Merchant Ops",
+  "fix": "Implement automated merchant closure monitoring and hold payouts or establish a direct customer refund path when a merchant shuts down.",
+  "case_summary": "We received 471 escalations driven by closed merchants leaving customers with no refund path, resulting in 25,729.87 USD in exposure and an average resolution time of 6.43 days. This issue accounts for 15.7 percent of escalations and is entirely preventable and repeatable. The fix requires upstream merchant monitoring to handle closures and refunds before customers contact support.",
+  "success_metric": "Reduction in escalations related to closed merchants without a refund path."
+ }
+}

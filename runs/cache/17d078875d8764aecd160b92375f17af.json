@@ -1,0 +1,12 @@
+{
+ "agent": "root_cause",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "owner": "Merchant Ops",
+  "fix": "Log the source and default of the Final Sale flag to find out how it gets set; any creation-time check is a precaution, not a fix of a known cause.",
+  "case_summary": "We observed 3045 misconfigured Final Sale deals causing 453 escalations and additional contacts and refunds. Merchant concentration, category concentration, and recent regression are refuted. How the flag gets set is not established.",
+  "success_metric": "Share of newly created Final Sale deals with logged flag provenance"
+ }
+}

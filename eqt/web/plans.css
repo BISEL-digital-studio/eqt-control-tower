@@ -1,0 +1,17 @@
+.plans { overflow-wrap: anywhere; }
+.plans .plan-entry, .plans .plan-task { border-top: 1px solid var(--line); padding-block: var(--s3); }
+.plans .plan-entry h3 { margin-top: 0; }
+.plans .plan-entry > p, .plans .plan-task > p { margin-block: var(--s2); }
+.plans .plan-entry > details { margin-top: var(--s4); }
+.plans form, .plans .plan-editor { background: var(--soft); border-radius: var(--r-in); padding: var(--s4); }
+.plans form h3 { margin: 0; }
+.plans .plan-editor { background: var(--surface); margin-bottom: var(--s2); }
+.plans .plan-fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,210px),1fr)); gap: var(--s3); }
+.plans label { display: grid; min-width: 0; gap: var(--s1); }
+.plans :is(input[type], select, textarea) {
+  display: block; min-width: 0; width: 100%; max-width: none; min-height: 40px;
+  padding: var(--s2) var(--s3); margin: 0; border-radius: 12px; color: var(--ink);
+  background: var(--surface); border: 1px solid #b9c0b6; font: 500 14px/1.5 var(--text);
+}
+.plans textarea { resize: vertical; }
+.plans .btn { line-height: 1.3; }

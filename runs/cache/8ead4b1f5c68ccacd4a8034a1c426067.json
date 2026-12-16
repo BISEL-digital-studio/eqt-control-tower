@@ -1,0 +1,12 @@
+{
+ "agent": "root_cause",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "owner": "Merchant Ops",
+  "fix": "Log the source of the flag to find out how it gets set; any creation-time check is a precaution, not a fix of a known cause.",
+  "case_summary": "We observed 453 escalations regarding Final Sale misconfiguration, resulting in 6.64 resolution days and a 0.50 retention rate. Top contact reasons include restrictions not disclosed and deals expiring before use. How the flag gets set is not established.",
+  "success_metric": "Share of misconfigured Final Sale orders with logged flag provenance"
+ }
+}

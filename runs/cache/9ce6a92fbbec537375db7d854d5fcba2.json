@@ -1,0 +1,15 @@
+{
+ "agent": "orchestrator",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "served_model": "gemini-3.8-flash",
+ "output": {
+  "calls": [
+   {
+    "specialist": "root_cause",
+    "reason": "Builds the escalation case file and proposes an upstream fix and owning team for this repeat root cause across merchants."
+   }
+  ],
+  "rationale": "The signal represents a platform-wide repeat root cause across multiple merchants rather than a merchant-scoped deal misconfiguration. Invoking root_cause directly addresses the upstream system failure without misapplying merchant-specific specialists."
+ }
+}

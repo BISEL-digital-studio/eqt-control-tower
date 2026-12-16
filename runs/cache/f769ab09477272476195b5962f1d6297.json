@@ -1,0 +1,14 @@
+{
+ "agent": "merchant_comms",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "subject": "Action required: Update 7 misconfigured deals",
+  "body": "Hello Merchant_0935, we noticed 7 deals are currently misconfigured as Final Sale, affecting 75 orders and resulting in 47 contacts and 1702.46 dollars in refunds. Please update these 7 deals to be refundable to prevent further customer friction. Thank you for your cooperation.",
+  "tone": "collaborative",
+  "asks": [
+   "Update the 7 misconfigured deals from Final Sale to refundable"
+  ]
+ }
+}

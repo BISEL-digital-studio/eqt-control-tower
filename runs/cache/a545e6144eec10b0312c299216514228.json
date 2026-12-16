@@ -1,0 +1,10 @@
+{
+ "agent": "orchestrator",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "served_model": "gemini-3.8-flash",
+ "output": {
+  "calls": [],
+  "rationale": "No specialists can be invoked because deal_auditor and merchant_comms require a merchant scope, while blast_radius and root_cause are restricted to deal misconfigurations and repeat root causes. This platform-level merchant drift signal must be decomposed into merchant-scoped alerts before actions can be taken."
+ }
+}

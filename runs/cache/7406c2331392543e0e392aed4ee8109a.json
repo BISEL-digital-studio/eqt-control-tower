@@ -1,0 +1,15 @@
+{
+ "agent": "orchestrator",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "served_model": "gemini-3.8-flash",
+ "output": {
+  "calls": [
+   {
+    "specialist": "merchant_comms",
+    "reason": "Drafts an outreach email addressing the merchant's elevated refund rate and slow response times across active deals."
+   }
+  ],
+  "rationale": "The signal indicates merchant drift regarding responsiveness and refund rates rather than deal policy misconfigurations. As such, direct merchant outreach is the only applicable intervention needed to drive upstream behavioral correction."
+ }
+}

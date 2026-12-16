@@ -1,0 +1,11 @@
+{
+ "agent": "deal_auditor",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "corrected_policy": "refundable",
+  "rationale": "The deals generated refund requests and contacts due to being mistakenly flagged as Final Sale, making refundable the correct policy to address these issues.",
+  "content_team_note": "Update the misconfigured deals from Final Sale to refundable to resolve contacts and refund requests."
+ }
+}

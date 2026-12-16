@@ -1,0 +1,53 @@
+{
+ "snapshots": [
+  {
+   "id": "abc88a122df217a18a705e840d5307556272ca2a0d4351bcf5cc07328f274ba6",
+   "as_of": "2026-04-20",
+   "origin": "original",
+   "path": "dataset",
+   "registered_by": "Anna",
+   "registered_at": "2026-12-14T10:14:02+00:00"
+  },
+  {
+   "id": "b393f12de6a4c9ff8b98bf13f99bf9a50749cf40e9d3755eb822ca92a76766c9",
+   "as_of": "2026-07-31",
+   "origin": "synthetic",
+   "path": "data/snapshots/cp8-v1-fixture",
+   "registered_by": "Anna",
+   "registered_at": "2026-12-14T10:14:04+00:00"
+  }
+ ],
+ "measurement_specs": [
+  {
+   "id": "5da1592daa144cb2b7c86abda59dcf92",
+   "plan_id": "b2dfb020b8824354ab3efe4daa135bc4",
+   "request_id": "bba37cfe98a544f5b5d8d593a015811d",
+   "signature": "{\"actor\":\"Anna\",\"request_id\":\"bba37cfe98a544f5b5d8d593a015811d\",\"plan_id\":\"b2dfb020b8824354ab3efe4daa135bc4\",\"task_id\":\"e9c436598b3b4c4b9efa0d0d8465323c\",\"attempt\":1,\"case_revision\":\"20261214T010210Z-live:de5812cc57bf3360ae4a82dcab34895b6719e1245c4765f1ab1606dfe4274377\",\"target_deal_ids\":[\"D-06CD6682\",\"D-12666A7D\",\"D-6A62D8B4\",\"D-761C3062\",\"D-7F9CFFF9\"],\"effective_date\":\"2026-04-01\",\"effective_provenance\":\"simulated\",\"followup_days\":90}",
+   "record": "{\"id\": \"5da1592daa144cb2b7c86abda59dcf92\", \"plan_id\": \"b2dfb020b8824354ab3efe4daa135bc4\", \"intervention_id\": \"b2dfb020b8824354ab3efe4daa135bc4/e9c436598b3b4c4b9efa0d0d8465323c/1\", \"task_id\": \"e9c436598b3b4c4b9efa0d0d8465323c\", \"attempt\": 1, \"case_id\": \"QC-CATALOG-01-M-928E726A\", \"case_revision\": \"20261214T010210Z-live:de5812cc57bf3360ae4a82dcab34895b6719e1245c4765f1ab1606dfe4274377\", \"baseline_snapshot_id\": \"abc88a122df217a18a705e840d5307556272ca2a0d4351bcf5cc07328f274ba6\", \"target_deal_ids\": [\"D-06CD6682\", \"D-12666A7D\", \"D-6A62D8B4\", \"D-761C3062\", \"D-7F9CFFF9\"], \"effective_date\": \"2026-04-01\", \"effective_provenance\": \"simulated\", \"followup_days\": 90, \"minimum_sample\": 30, \"protocol_version\": \"final-sale-outcome-v1\", \"created_by\": \"Anna\", \"created_at\": \"2026-12-14T00:00:00+00:00\", \"after_results\": false, \"categories\": [\"Retail\"], \"comparison_rule\": \"Deals flagged Final Sale by mistake in the baseline snapshot, in the target deals' categories, excluding every deal of this case. Deals changed in the follow-up snapshot are dropped from both windows.\", \"comparison_deal_ids\": [\"D-02BDCE68\", \"D-03024167\", \"D-0321FB28\"], \"windows\": {\"baseline_start\": \"2025-10-01\", \"baseline_end\": \"2026-03-31\", \"followup_start\": \"2026-04-01\", \"followup_end\": \"2026-06-29\"}}"
+  }
+ ],
+ "measurements": [
+  {
+   "id": "31a97039b8f546568fd74d6aa29197f4",
+   "spec_id": "5da1592daa144cb2b7c86abda59dcf92",
+   "snapshot_id": "b393f12de6a4c9ff8b98bf13f99bf9a50749cf40e9d3755eb822ca92a76766c9",
+   "request_id": "7427f3a88f05490183e4e874b57fddc8",
+   "signature": "5da1592daa144cb2b7c86abda59dcf92:{\"actor\":\"Rita\",\"request_id\":\"7427f3a88f05490183e4e874b57fddc8\",\"snapshot_id\":\"b393f12de6a4c9ff8b98bf13f99bf9a50749cf40e9d3755eb822ca92a76766c9\"}",
+   "record": "{\"id\": \"31a97039b8f546568fd74d6aa29197f4\", \"spec_id\": \"5da1592daa144cb2b7c86abda59dcf92\", \"snapshot_id\": \"b393f12de6a4c9ff8b98bf13f99bf9a50749cf40e9d3755eb822ca92a76766c9\", \"as_of\": \"2026-07-31\", \"origin\": \"synthetic\", \"evaluated_by\": \"Rita\", \"evaluated_at\": \"2026-12-14T00:00:00+00:00\", \"result\": {\"verdict\": \"improved\", \"ready_on\": \"2026-07-20\", \"configuration\": {\"status\": \"corrected\", \"followup_orders\": 400, \"final_sale_order_ids\": [], \"final_sale_catalog_deal_ids\": [], \"deals_without_followup_orders\": []}, \"cells\": {\"target\": {\"before\": {\"orders\": 62, \"order_ids\": [\"O-0711B22266\", \"O-0BF50FF126\", \"O-164AD9123B\"], \"refunded\": {\"count\": 6, \"rate\": 0.0967741935483871, \"order_ids\": [\"O-99CDB2DB3B\", \"O-A05818D423\", \"O-B8A31D022D\"]}, \"contacted\": {\"count\": 25, \"rate\": 0.4032258064516129, \"order_ids\": [\"O-0BF50FF126\", \"O-1FA0AD1FDE\", \"O-3138F9F294\"]}}, \"after\": {\"orders\": 400, \"order_ids\": [\"O-SYN0000000\", \"O-SYN0000001\", \"O-SYN0000002\"], \"refunded\": {\"count\": 2, \"rate\": 0.005, \"order_ids\": [\"O-SYN0000099\", \"O-SYN0000299\"]}, \"contacted\": {\"count\": 20, \"rate\": 0.05, \"order_ids\": [\"O-SYN0000009\", \"O-SYN0000029\", \"O-SYN0000049\"]}}}, \"comparison\": {\"before\": {\"orders\": 3575, \"order_ids\": [\"O-000447C1DD\", \"O-0013262757\", \"O-002AC71014\"], \"refunded\": {\"count\": 680, \"rate\": 0.1902097902097902, \"order_ids\": [\"O-002AC71014\", \"O-013D52E48B\", \"O-01651A0CF9\"]}, \"contacted\": {\"count\": 1562, \"rate\": 0.4369230769230769, \"order_ids\": [\"O-0013262757\", \"O-009CB86590\", \"O-013873C12F\"]}}, \"after\": {\"orders\": 1500, \"order_ids\": [\"O-SYN0000400\", \"O-SYN0000401\", \"O-SYN0000402\"], \"refunded\": {\"count\": 285, \"rate\": 0.19, \"order_ids\": [\"O-SYN0000402\", \"O-SYN0000407\", \"O-SYN0000413\"]}, \"contacted\": {\"count\": 655, \"rate\": 0.43666666666666665, \"order_ids\": [\"O-SYN0000401\", \"O-SYN0000403\", \"O-SYN0000405\"]}}}}, \"metrics\": [{\"key\": \"refunded\", \"label\": \"Orders refunded\", \"role\": \"primary\", \"target_change\": {\"difference\": -0.09177419354838709, \"low\": -0.19055482458909212, \"high\": -0.038490374299157644}, \"comparison_change\": {\"difference\": -0.00020979020979020047, \"low\": -0.023384398564745987, \"high\": 0.023931616745097875}, \"difference\": {\"difference\": -0.09156440333859689, \"low\": -0.19325226199714773, \"high\": -0.033459086316915125}, \"reading\": \"improved\"}, {\"key\": \"contacted\", \"label\": \"Orders with a customer contact\", \"role\": \"secondary\", \"target_change\": {\"difference\": -0.3532258064516129, \"low\": -0.47870792643121385, \"high\": -0.23730368102282448}, \"comparison_change\": {\"difference\": -0.0002564102564102666, \"low\": -0.03003202374333973, \"high\": 0.02971704480352308}, \"difference\": {\"difference\": -0.3529693961952026, \"low\": -0.48198168414795856, \"high\": -0.2332842829920529}, \"reading\": \"improved\"}], \"dropped_comparison_deal_ids\": [], \"limitations\": [\"Refund dates are unavailable, so earlier orders have had longer to be refunded.\", \"Orders may cluster by deal and customer, so the intervals are likely too narrow.\", \"Concurrent changes are uncontrolled. The result does not show what caused a difference.\", \"Synthetic data is not real operational evidence.\", \"The minimum of 30 mature orders per cell is provisional and uncalibrated.\"]}}"
+  }
+ ],
+ "ddl": [
+  "CREATE TABLE snapshots (id TEXT PRIMARY KEY, as_of TEXT NOT NULL,\n        origin TEXT NOT NULL CHECK (origin IN ('original','synthetic')), path TEXT NOT NULL,\n        registered_by TEXT NOT NULL, registered_at TEXT NOT NULL)",
+  "CREATE TRIGGER snapshots_no_update BEFORE UPDATE ON snapshots BEGIN SELECT RAISE(ABORT, 'snapshots is append-only'); END",
+  "CREATE TRIGGER snapshots_no_delete BEFORE DELETE ON snapshots BEGIN SELECT RAISE(ABORT, 'snapshots is append-only'); END",
+  "CREATE TABLE measurement_specs (id TEXT PRIMARY KEY, plan_id TEXT NOT NULL,\n        request_id TEXT UNIQUE NOT NULL, signature TEXT NOT NULL, record TEXT NOT NULL)",
+  "CREATE TRIGGER measurement_specs_no_update BEFORE UPDATE ON measurement_specs BEGIN SELECT RAISE(ABORT, 'measurement_specs is append-only'); END",
+  "CREATE TRIGGER measurement_specs_no_delete BEFORE DELETE ON measurement_specs BEGIN SELECT RAISE(ABORT, 'measurement_specs is append-only'); END",
+  "CREATE TABLE measurements (id TEXT PRIMARY KEY, spec_id TEXT NOT NULL REFERENCES measurement_specs(id),\n        snapshot_id TEXT NOT NULL REFERENCES snapshots(id), request_id TEXT UNIQUE NOT NULL,\n        signature TEXT NOT NULL, record TEXT NOT NULL, UNIQUE (spec_id, snapshot_id))",
+  "CREATE TRIGGER measurements_no_update BEFORE UPDATE ON measurements BEGIN SELECT RAISE(ABORT, 'measurements is append-only'); END",
+  "CREATE TRIGGER measurements_no_delete BEFORE DELETE ON measurements BEGIN SELECT RAISE(ABORT, 'measurements is append-only'); END"
+ ],
+ "plan_id": "b2dfb020b8824354ab3efe4daa135bc4",
+ "task_id": "e9c436598b3b4c4b9efa0d0d8465323c",
+ "note": "Written by the CP8 code at 452d282. Order and comparison ID lists are cut to three."
+}

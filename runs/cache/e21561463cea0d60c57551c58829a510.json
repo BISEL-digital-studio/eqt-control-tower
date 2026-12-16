@@ -1,0 +1,12 @@
+{
+ "agent": "root_cause",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "served_model": "gemini-3.5-flash-lite",
+ "output": {
+  "owner": "Merchant Ops",
+  "fix": "Implement validation checks during deal creation to prevent Final Sale misconfigurations.",
+  "case_summary": "A recurring issue involving Final Sale misconfigurations led to 453 escalations and a resolution time of over 6 days. Top contact reasons include undisclosed restrictions and expired deals. The root cause stems from policy misconfigurations affecting 7 deals and 75 orders. To prevent recurrence, Merchant Ops must enforce stricter deal setup validation rather than relying on reactive customer service refunds.",
+  "success_metric": "misconfigured_orders"
+ }
+}
